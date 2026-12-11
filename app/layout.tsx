@@ -9,7 +9,6 @@ const notoChinese = Noto_Sans_SC({ weight: ['400', '500', '600', '700'], variabl
 export const metadata: Metadata = {
   title: 'ESTIMEX TRADING | Import & Export, Merkato Addis Ababa',
   description: 'ESTIMEX TRADING is a permanent importer of general goods, focused on salon appliances, hairdressing tools and materials in Merkato, Addis Ababa.',
-  generator: 'v0.app',
   openGraph: {
     title: 'ESTIMEX TRADING | Import & Export',
     description: 'General import and export, with a focus on salon appliances and hairdressing supplies. Based in Merkato, Addis Ababa.',
